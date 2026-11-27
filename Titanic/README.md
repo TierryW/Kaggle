@@ -309,7 +309,7 @@ from scipy.stats import randint
 1. Clone este repositório:
 
 ```bash
-git clone https://github.com/SEU-USUARIO/SEU-REPOSITORIO.git
+git clone https://github.com/TierryW/Kaggle.git
 ```
 
 2. Acesse a pasta do projeto:
