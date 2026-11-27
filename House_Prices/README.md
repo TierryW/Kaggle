@@ -130,21 +130,7 @@ Entre os procedimentos utilizados, destacam-se:
 
 Uma das estratégias utilizadas foi a transformação logarítmica da variável *SalePrice*.
 
-Como os preços dos imóveis apresentam assimetria positiva, foi utilizada a função *log1p*, por meio de *TransformedTargetRegressor*, durante o treinamento dos modelos.
-
-A transformação aplicada é:
-
-<p align="center">
-  <img src="images/cal1.png" alt="Cal1">
-</p>
-
-Para recuperar os valores na escala original, foi utilizada a transformação inversa:
-
-<p align="center">
-  <img src="images/cal2.png" alt="Cal2">
-</p>
-
-Essa abordagem permite trabalhar com uma distribuição transformada durante o treinamento, mantendo as previsões na escala original dos preços.
+O `TransformedTargetRegressor` foi utilizado para aplicar uma transformação logarítmica à variável-alvo (*SalePrice*) durante o treinamento dos modelos de regressão. 
 
 ### Modelagem
 
